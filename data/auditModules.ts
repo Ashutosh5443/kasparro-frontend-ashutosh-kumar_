@@ -1,0 +1,60 @@
+import { AuditModule } from "../types/audit";
+
+export const auditModules: AuditModule[] = [
+  {
+    id: "content",
+    name: "Semantic Authority",
+    score: 74,
+    insights: ["Dominant entity for 'Enterprise API' queries."],
+    issues: ["Thin content on 'Security Compliance'."],
+    recommendations: ["Implement schema.org/SoftwareApplication markup."],
+  },
+  {
+    id: "trust",
+    name: "Trust & Hallucination",
+    score: 81,
+    insights: ["High author credibility detected."],
+    issues: ["ChatGPT occasionally hallucinates a 'Free Tier'."],
+    recommendations: ["Explicitly state 'No Free Tier' in FAQ."],
+  },
+  {
+    id: "sentiment",
+    name: "Sentiment Analysis",
+    score: 65,
+    insights: ["Positive sentiment in technical forums."],
+    issues: ["Negative drift in pricing discussions."],
+    recommendations: ["Create a transparent pricing comparison page."],
+  },
+  {
+    id: "citations",
+    name: "Citation Flow",
+    score: 88,
+    insights: ["Strong backlinks from documentation hubs."],
+    issues: ["Low citation count in G2/Capterra summaries."],
+    recommendations: ["Incentivize detailed user reviews on verified platforms."],
+  },
+  {
+    id: "velocity",
+    name: "Information Velocity",
+    score: 92,
+    insights: ["New features indexed within 24 hours."],
+    issues: ["Blog posts lag in Perplexity discovery."],
+    recommendations: ["Submit URLs directly to indexers post-publish."],
+  },
+  {
+    id: "structure",
+    name: "Schema & Knowledge Graph",
+    score: 45,
+    insights: ["Basic Organization schema found."],
+    issues: ["Missing 'Product' and 'Offer' structured data."],
+    recommendations: ["Deploy full JSON-LD package for all core products."],
+  },
+  {
+    id: "competitors",
+    name: "Competitive Share",
+    score: 58,
+    insights: ["Leading vs. Startup competitors."],
+    issues: ["Losing 'Best X Tool' queries to Legacy Inc."],
+    recommendations: ["Create comparison pages targeting competitor brand keywords."],
+  },
+];
